@@ -46,6 +46,7 @@
     var form = document.getElementById(formId);
     var formStatus = document.getElementById(statusId);
     if (!form || !formStatus) return;
+    if (form.dataset && form.dataset.source) sourceTag = form.dataset.source;
 
     form.addEventListener("submit", function (e) {
       e.preventDefault();
